@@ -290,8 +290,8 @@ pub async fn get_training_examples() -> Result<Vec<String>, ServerFnError> {
 
 ## 🤝 Related Crates
 
-- **[cj-dictionary](../cj-dictionary/)** - Character lookup foundation (dependency)
-- **[cj-llm](../cj-llm/)** - LLM inference engine (independent)
+- **[cj-dictionary](https://github.com/movapages/cj-dictionary)** - Character lookup foundation (dependency)
+- **[cj-llm](https://github.com/movapages/cj-llm)** - LLM inference engine (independent)
 
 ## 📄 License
 
